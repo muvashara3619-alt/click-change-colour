@@ -1,0 +1,30 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.2em;
+
+}
+div#wrapper{
+    margin: 20px auto 0px auto;
+    width: 50%;
+
+}
+#button {
+    display: inline-block;
+    line-height: 30px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    
+}
+.black{
+    color: white;
+    background-color: black;
+}
+.white{
+    color: black;
+    background-color: white;
+}
+.pharagraph{
+    align-items: center;
+    text-align: justify ;
+}
